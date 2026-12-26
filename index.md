@@ -1,3 +1,8 @@
+---
+title: LogicLab
+layout: default
+---
+
 # LogicLab
 
 LogicLab is a personal academic research project maintained by **Nguyen Quoc Tuan**. It focuses on computational logic, automated reasoning, and experimental research in artificial intelligence and computer science.
