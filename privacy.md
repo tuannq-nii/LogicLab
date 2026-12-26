@@ -1,3 +1,9 @@
+---
+title: Privacy Policy
+layout: default
+permalink: /privacy/
+---
+
 # LogicLab – Privacy Policy
 
 **Last updated:** December 27, 2026
